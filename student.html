@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#308279">
+  <title>لوحة الطالب | مدارس منارة الأنجال الأهلية</title>
+  <link rel="icon" type="image/png" href="assets/favicon-256.png">
+  <link rel="apple-touch-icon" href="assets/favicon-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="student.css">
+</head>
+<body class="sd">
+  <div class="sd-shell">
+    <aside class="sd-side" id="sdSide" aria-label="القائمة الجانبية">
+      <a class="brand sd-brand" href="index.html" aria-label="مدارس منارة الأنجال الأهلية - الصفحة الرئيسية للموقع"><img class="brand-logo" src="assets/logo-mark.png" alt="" width="70" height="37"><span class="brand-name">مدارس منارة الأنجال الأهلية<small>منصة القدرات</small></span></a>
+      <nav class="sd-nav" id="sdNav" aria-label="أقسام لوحة الطالب">
+        <a href="#/dashboard" data-route="dashboard"><span aria-hidden="true">◧</span>الرئيسية</a>
+        <a href="#/lessons" data-route="lessons"><span aria-hidden="true">▶</span>الدروس</a>
+        <a href="#/tests" data-route="tests"><span aria-hidden="true">▤</span>الاختبارات</a>
+        <a href="#/results" data-route="results"><span aria-hidden="true">↗</span>النتائج</a>
+        <a href="#/resources" data-route="resources"><span aria-hidden="true">▥</span>المصادر</a>
+        <a href="#/assistant" data-route="assistant"><span aria-hidden="true">✧</span>المساعد الذكي</a>
+        <a href="#/profile" data-route="profile"><span aria-hidden="true">◉</span>حسابي</a>
+      </nav>
+      <div class="sd-side-foot"><small>إشراف</small><b>لجنة القدرات</b></div>
+    </aside>
+    <div class="sd-overlay" id="sdOverlay" hidden></div>
+
+    <div class="sd-main">
+    <div class="sd-banner" role="note"><b>مرحلة تجريبية</b> — تقدّمك ونتائجك محفوظة في متصفح هذا الجهاز فقط.</div>
+      <header class="sd-top">
+        <button class="sd-menu-btn" id="sdMenuBtn" type="button" aria-label="القائمة" aria-controls="sdSide" aria-expanded="false">☰</button>
+        <h1 class="sd-top-title" id="sdTitle">الرئيسية</h1>
+        <a class="sd-user" href="#/profile"><span class="sd-avatar" id="sdAvatar" aria-hidden="true"></span><span id="sdUserName"></span></a>
+      </header>
+      <main id="sdView" class="sd-view" tabindex="-1">
+        <noscript><p>تحتاج لوحة الطالب إلى تفعيل JavaScript.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <div class="sd-toast" id="sdToast" role="status" aria-live="polite"></div>
+  <script src="store.js"></script>
+  <script src="student.js"></script>
+</body>
+</html>

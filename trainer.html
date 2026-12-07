@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#308279">
+  <title>لوحة المدرّب | مدارس منارة الأنجال الأهلية</title>
+  <link rel="icon" type="image/png" href="assets/favicon-256.png">
+  <link rel="apple-touch-icon" href="assets/favicon-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="student.css">
+  <link rel="stylesheet" href="trainer.css">
+</head>
+<body class="sd tr">
+  <div class="sd-shell">
+    <aside class="sd-side" id="sdSide" aria-label="القائمة الجانبية">
+      <a class="brand sd-brand" href="index.html" aria-label="مدارس منارة الأنجال الأهلية - الصفحة الرئيسية للموقع"><img class="brand-logo" src="assets/logo-mark.png" alt="" width="70" height="37"><span class="brand-name">مدارس منارة الأنجال الأهلية<small>لوحة المدرّب</small></span></a>
+      <nav class="sd-nav" id="sdNav" aria-label="أقسام لوحة المدرّب">
+        <a href="#/dashboard" data-route="dashboard"><span aria-hidden="true">◧</span>الرئيسية</a>
+        <a href="#/students" data-route="students"><span aria-hidden="true">◎</span>الطلاب</a>
+        <a href="#/exams" data-route="exams"><span aria-hidden="true">▤</span>الاختبارات</a>
+        <a href="#/files" data-route="files"><span aria-hidden="true">▥</span>الملفات</a>
+        <a href="#/profile" data-route="profile"><span aria-hidden="true">◉</span>حسابي</a>
+      </nav>
+      <div class="sd-side-foot"><small>إشراف</small><b>لجنة القدرات</b></div>
+    </aside>
+    <div class="sd-overlay" id="sdOverlay" hidden></div>
+
+    <div class="sd-main">
+      <div class="sd-banner" role="note"><b>مرحلة تجريبية</b> — البيانات محفوظة في متصفح هذا الجهاز فقط، وتوليد الأسئلة بالذكاء الاصطناعي محاكاة حتى يُربط الخادم.</div>
+      <header class="sd-top">
+        <button class="sd-menu-btn" id="sdMenuBtn" type="button" aria-label="القائمة" aria-controls="sdSide" aria-expanded="false">☰</button>
+        <h1 class="sd-top-title" id="sdTitle">الرئيسية</h1>
+        <a class="sd-user" href="#/profile"><span class="sd-avatar" id="sdAvatar" aria-hidden="true"></span><span id="sdUserName"></span></a>
+      </header>
+      <main id="sdView" class="sd-view" tabindex="-1">
+        <noscript><p>تحتاج لوحة المدرّب إلى تفعيل JavaScript.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="authGate" aria-hidden="true"><section class="login-modal" role="dialog" aria-modal="true" aria-labelledby="gateTitle" aria-describedby="gateMsg"><img class="modal-logo-img" src="assets/logo-mark.png" alt="" width="84" height="44"><span class="section-kicker" id="gateKicker"></span><h2 id="gateTitle"></h2><p class="modal-subtitle" id="gateSub"></p><form id="gateForm" novalidate><div id="gateNameWrap"><label for="gName">الاسم</label><input id="gName" autocomplete="name" maxlength="60"></div><label for="gUser">اسم المستخدم</label><input id="gUser" autocomplete="username" autocapitalize="none" spellcheck="false" dir="ltr" maxlength="20"><label for="gPass">كلمة المرور</label><input id="gPass" type="password" autocomplete="current-password"><div id="gatePass2Wrap"><label for="gPass2">تأكيد كلمة المرور</label><input id="gPass2" type="password" autocomplete="new-password"></div><button class="btn btn-main submit-btn" type="submit" id="gateBtn"></button></form><a class="link-btn" href="index.html">← العودة إلى الموقع</a><p class="demo-note" id="gateMsg" role="status" aria-live="polite"></p></section></div>
+
+  <div class="sd-toast" id="sdToast" role="status" aria-live="polite"></div>
+  <script src="store.js"></script>
+  <script src="trainer.js"></script>
+</body>
+</html>
